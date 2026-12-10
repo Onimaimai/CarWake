@@ -1,0 +1,16 @@
+version: 3.0.3
+apkFileName: CarWake-v1.65.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 28
+versionInfo:
+  versionCode: 66
+  versionName: 1.65
+resourcesInfo:
+  packageId: 127
+  keepRawValues: true
+doNotCompress:
+- assets/xposed_init

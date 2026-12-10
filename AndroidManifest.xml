@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.eta.carwake">
+    <application android:label="CarWake">
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposeddescription" android:value="CarWith投屏时语音唤醒转为车机端小爱(等同点击小爱图标)"/>
+        <meta-data android:name="xposedminversion" android:value="93"/>
+        <meta-data android:name="xposedscope" android:resource="@array/xposed_scope"/>
+        <activity android:exported="1" android:label="CarWake 设置" android:name="com.eta.carwake.SettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.eta.carwake.config" android:exported="1" android:name="com.eta.carwake.ConfigProvider"/>
+    </application>
+</manifest>

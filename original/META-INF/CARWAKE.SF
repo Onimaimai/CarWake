@@ -1,0 +1,18 @@
+Signature-Version: 1.0
+Created-By: 25.0.5 (Debian)
+SHA-256-Digest-Manifest: cQ+fK/V83CatWKRhABvMoWYsTl/adleyUCBJACptrT8=
+SHA-256-Digest-Manifest-Main-Attributes: tKvZ1eTQHE+4v3JVgyVXm529EHFX1rI
+ KXCQL8sN4DMw=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: eUV4FCQ+YCHpzT7uSJdRz7UPGg/WBQgz3Zi7IT9rYgU=
+
+Name: resources.arsc
+SHA-256-Digest: uGwTKH8xFocCkMcg12LjvbycGX5VG0PDDcqJxrirOgc=
+
+Name: classes.dex
+SHA-256-Digest: 0OtpeFeW8qdJkQYJfdHRLLah1VgFdA5TqpWdn+fLqgE=
+
+Name: assets/xposed_init
+SHA-256-Digest: ogt6LlfF3tE0+bb5mfWGEAVQrUgo6vuK0jfZvjgvGgs=
+
