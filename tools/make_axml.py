@@ -15,8 +15,8 @@ TYPE_REFERENCE = 0x01
 
 MANIFEST = ("manifest", [
     (False, "package", "com.eta.carwake", TYPE_STRING),
-    (True, "versionCode", 120, TYPE_INT_DEC),
-    (True, "versionName", "2.19", TYPE_STRING),
+    (True, "versionCode", 121, TYPE_INT_DEC),
+    (True, "versionName", "2.20", TYPE_STRING),
 ], [
     ("uses-sdk", [
         (True, "minSdkVersion", 26, TYPE_INT_DEC),

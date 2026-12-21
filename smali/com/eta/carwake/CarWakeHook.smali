@@ -3602,14 +3602,47 @@
     .end array-data
 .end method
 
+.method private static findOpenMediaUtil(Ljava/lang/ClassLoader;)Ljava/lang/Class;
+    .locals 2
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    const-string v1, "q6.i0"
+
+    invoke-static {v1, p0}, Lde/robv/android/xposed/XposedHelpers;->findClass(Ljava/lang/String;Ljava/lang/ClassLoader;)Ljava/lang/Class;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    :try_start_1
+    const-string v1, "p6.i0"
+
+    invoke-static {v1, p0}, Lde/robv/android/xposed/XposedHelpers;->findClass(Ljava/lang/String;Ljava/lang/ClassLoader;)Ljava/lang/Class;
+
+    move-result-object v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    const/4 v0, 0x0
+
+    :goto_0
+    return-object v0
+.end method
+
 .method private static openMusicAppByDock(Ljava/lang/ClassLoader;Landroid/content/Context;)V
     .locals 1
 
     .line 766
     :try_start_0
-    const-string v0, "p6.i0"
-
-    invoke-static {v0, p0}, Lde/robv/android/xposed/XposedHelpers;->findClass(Ljava/lang/String;Ljava/lang/ClassLoader;)Ljava/lang/Class;
+    invoke-static {p0}, Lcom/eta/carwake/CarWakeHook;->findOpenMediaUtil(Ljava/lang/ClassLoader;)Ljava/lang/Class;
 
     move-result-object p0
 
@@ -5725,9 +5758,7 @@
     if-nez p2, :cond_1
 
     .line 887
-    const-string p1, "p6.i0"
-
-    invoke-static {p1, p0}, Lde/robv/android/xposed/XposedHelpers;->findClass(Ljava/lang/String;Ljava/lang/ClassLoader;)Ljava/lang/Class;
+    invoke-static {p0}, Lcom/eta/carwake/CarWakeHook;->findOpenMediaUtil(Ljava/lang/ClassLoader;)Ljava/lang/Class;
 
     move-result-object p0
 

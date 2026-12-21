@@ -1,6 +1,6 @@
 # CarWake
 
-面向小米 CarWith（`com.miui.carlink`）的 LSPosed / Xposed 模块，当前版本 **v2.19**，适配 CarWith 4.0.25。
+面向小米 CarWith（`com.miui.carlink`）的 LSPosed / Xposed 模块，当前版本 **v2.20**，适配 CarWith 4.0.25。
 
 ## 功能
 
@@ -8,6 +8,7 @@
 - **音乐卡片封面修复**：部分播放器下 CarWith 把封面地址拼成 `kugou://song/<hash>`，图片无法解码。模块改为使用 MediaSession 提供的真实封面地址。
 - **歌词与封面切换修复**：修正歌词区点击的放行逻辑，封面模式与歌词模式可以双向切换；封面模式下点击歌词区域也能切回封面。
 - **浅色模式歌词配色**：非深色模式下把不可见的歌词默认色替换为可读的深色。
+- **启动项（上车自动打开应用）**：修复 CarWith 4.0.25 改混淆后内部类名从 `p6.i0` 变为 `q6.i0`，导致启动项里“音乐”步骤报 `ClassNotFoundException` 而失效的问题（已兼容两个类名）。
 
 模块作用域只有三个包：`com.miui.voiceassist`、`com.miui.voicetrigger`、`com.miui.carlink`。
 
